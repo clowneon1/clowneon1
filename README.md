@@ -12,7 +12,7 @@
 ### 🏅 Certifications
 
 <a href="https://www.credly.com/badges/6e4396d0-b9ac-47c7-8837-d482bbbf3baa"><img src="https://images.credly.com/size/220x220/images/6727cc49-654e-4d0d-8f17-0baa5e1be7f1/blob" alt="Terraform Associate" width="220"></a>
-<a href="https://www.credly.com/badges/92161de5-e0b2-466a-a83c-d330541ee0d4"><img src="https://images.credly.com/size/220x220/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png" alt="AWS Cloud Practitioner" width="220"></a>
+<a href="https://www.credly.com/badges/92161de5-e0b2-466a-a83c-d330541ee0d4"><img src="https://images.credly.com/size/220x220/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png" alt="AWS Solutions Architect Associate" width="220"></a>
 
 <!-- profile -->
 
